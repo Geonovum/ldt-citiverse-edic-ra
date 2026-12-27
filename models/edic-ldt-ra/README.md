@@ -21,7 +21,7 @@ The five views follow the EIRA LOST structure: Legal, Organisational, Semantic, 
 
 ## Validation
 
-Every check passed with **0 errors and 0 warnings**: baseline v2.1 on 10 December 2026, WP6 extension v2.2 on 12 December 2026 (00:16 CET), agent extension v2.3 on 27 December 2026 (14:20 CET):
+Every check passed with **0 errors and 0 warnings**: baseline v2.1 on 10 December 2026, WP6 extension v2.2 on 12 December 2026 (00:16 CET), agent extension v2.3 on 27 December 2026 (14:38 CET):
 
 | Check | Engine | Input | Baseline v2.1 | WP6 extension v2.2 | Agent extension v2.3 |
 |---|---|---|---|---|---|
