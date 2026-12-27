@@ -1,6 +1,6 @@
 {
   "dct_type_fix": 67,
-  "stamp": "20261227T133839Z",
+  "stamp": "20261227T134811Z",
   "catalogue": "edic_catalogue_agent_extension_v2_3.csv",
   "puri_base": "https://ilabs.ai/id/edic-ldt/abb/",
   "generated": {
@@ -200,7 +200,7 @@
       "result": "SUCCESS",
       "errors": 0,
       "warnings": 0,
-      "report": "agent_extension_EDIC_LDT_RA_v2_3_20261227/agent_extension_EDIC_LDT_RA_v2_3_20261227__ldt_rules.1_0_0__20261227T133835Z.tar.xml"
+      "report": "agent_extension_EDIC_LDT_RA_v2_3_20261227/agent_extension_EDIC_LDT_RA_v2_3_20261227__ldt_rules.1_0_0__20261227T134807Z.tar.xml"
     },
     {
       "type": "ldt_schematron.1_0_0",
@@ -208,7 +208,7 @@
       "result": "SUCCESS",
       "errors": 0,
       "warnings": 0,
-      "report": "agent_extension_EDIC_LDT_RA_v2_3_20261227/agent_extension_EDIC_LDT_RA_v2_3_20261227_exchange__ldt_schematron.1_0_0__20261227T133836Z.tar.xml"
+      "report": "agent_extension_EDIC_LDT_RA_v2_3_20261227/agent_extension_EDIC_LDT_RA_v2_3_20261227_exchange__ldt_schematron.1_0_0__20261227T134808Z.tar.xml"
     },
     {
       "type": "solution_completeness_basic.7_0_0",
@@ -216,7 +216,7 @@
       "result": "SUCCESS",
       "errors": 0,
       "warnings": 0,
-      "report": "agent_extension_EDIC_LDT_RA_v2_3_20261227/agent_extension_EDIC_LDT_RA_v2_3_20261227_exchange__solution_completeness_basic.7_0_0__20261227T133836Z.tar.xml",
+      "report": "agent_extension_EDIC_LDT_RA_v2_3_20261227/agent_extension_EDIC_LDT_RA_v2_3_20261227_exchange__solution_completeness_basic.7_0_0__20261227T134808Z.tar.xml",
       "fault": null,
       "first_items": []
     },
@@ -226,7 +226,7 @@
       "result": "SUCCESS",
       "errors": 0,
       "warnings": 0,
-      "report": "agent_extension_EDIC_LDT_RA_v2_3_20261227/agent_extension_EDIC_LDT_RA_v2_3_20261227_exchange__solution_conformance4.7_0_0__20261227T133837Z.tar.xml",
+      "report": "agent_extension_EDIC_LDT_RA_v2_3_20261227/agent_extension_EDIC_LDT_RA_v2_3_20261227_exchange__solution_conformance4.7_0_0__20261227T134809Z.tar.xml",
       "fault": null,
       "first_items": []
     }

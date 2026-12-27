@@ -21,7 +21,7 @@ The five views follow the EIRA LOST structure: Legal, Organisational, Semantic, 
 
 ## Validation
 
-Every check passed with **0 errors and 0 warnings**: baseline v2.1 on 10 December 2026, WP6 extension v2.2 on 12 December 2026 (00:16 CET), agent extension v2.3 on 27 December 2026 (14:38 CET):
+Every check passed with **0 errors and 0 warnings**: baseline v2.1 on 10 December 2026, WP6 extension v2.2 on 12 December 2026 (00:16 CET), agent extension v2.3 on 27 December 2026 (14:48 CET):
 
 | Check | Engine | Input | Baseline v2.1 | WP6 extension v2.2 | Agent extension v2.3 |
 |---|---|---|---|---|---|
@@ -108,7 +108,7 @@ The extension adds 18 catalogue entries on top of the WP6 extension v2.2. They d
   - Signature algorithm agility for tokens (RFC 7518, RFC 8037, RFC 9964): the algorithm is a setting of the verifier, and the list includes the post-quantum ML-DSA
   - Key attestation (OpenID4VCI 1.0, appendix D; ISO/IEC 18045 attack potential): how a signing key is held
   - SECDSA (Split-ECDSA, IACR ePrint 2021/910): a design, not a standard, listed as one candidate way to realise holder key custody; no SECDSA back-end is part of any solution here
-  - glTF Gaussian splats in OGC 3D Tiles 1.1; the glTF extensions are drafts
+  - glTF Gaussian splats in OGC 3D Tiles 1.1; the SPZ compression extension of glTF is a draft
   - Twin scene passport 0.5 and twin reply 0.3: iLabs JSON Schemas, draft
   - Trial of an AI system inside a twin: iLabs trial contract 0.1, draft
 - **SBBs** (parts of iLabs' open core with the working name TwinDrop; Apache-2.0; in development; its repository is not public yet, and nobody but its builder has run it):
