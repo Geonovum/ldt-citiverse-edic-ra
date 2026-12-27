@@ -1,0 +1,13 @@
+{
+  "validation_type": "solution_completeness_basic.7_0_0",
+  "result": "SUCCESS",
+  "errors": 0,
+  "warnings": 0,
+  "infos": 0,
+  "assertions": 0,
+  "items": [],
+  "report_file": "wp6_extension_EDIC_LDT_RA_v2_2_20261212/wp6_extension_EDIC_LDT_RA_v2_2_20261212_exchange__solution_completeness_basic.7_0_0__20261211T231649Z.tar.xml",
+  "date": "2026-12-11T23:16:50.515Z",
+  "http_status": 200,
+  "fault": null
+}

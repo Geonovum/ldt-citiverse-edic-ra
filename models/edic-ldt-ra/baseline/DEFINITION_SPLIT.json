@@ -1,0 +1,13 @@
+{
+  "baseline_EDIC_LDT_RA_v2_1_20261210_definition_exchange.xml": {
+    "sbbs_removed": 25,
+    "relationships_removed": 94,
+    "dct_type_rewritten": 0,
+    "xsd_valid": true,
+    "result": "SUCCESS",
+    "errors": 0,
+    "by_rule": {},
+    "upstream_items": [],
+    "report": "baseline_EDIC_LDT_RA_v2_1_20261210_definition_exchange__definition_completeness4.7_0_0__20261210T183556Z.tar.xml"
+  }
+}

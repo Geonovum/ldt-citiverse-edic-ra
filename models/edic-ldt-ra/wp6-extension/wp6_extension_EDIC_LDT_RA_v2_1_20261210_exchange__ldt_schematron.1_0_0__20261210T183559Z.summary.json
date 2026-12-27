@@ -1,0 +1,13 @@
+{
+  "validation_type": "ldt_schematron.1_0_0",
+  "result": "SUCCESS",
+  "errors": 0,
+  "warnings": 0,
+  "infos": 0,
+  "assertions": 51,
+  "items": [],
+  "report_file": "wp6_extension_EDIC_LDT_RA_v2_1_20261210/wp6_extension_EDIC_LDT_RA_v2_1_20261210_exchange__ldt_schematron.1_0_0__20261210T183559Z.tar.xml",
+  "date": "2026-12-10T18:35:59Z",
+  "http_status": 0,
+  "fault": null
+}

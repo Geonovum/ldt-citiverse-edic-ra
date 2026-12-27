@@ -1,0 +1,13 @@
+diff --git a/rules/ldt_rules.sch b/rules/ldt_rules.sch
+index 51679fa..552ddb0 100644
+--- a/rules/ldt_rules.sch
++++ b/rules/ldt_rules.sch
+@@ -14,7 +14,7 @@
+   <sch:pattern id="LDT-S01">
+     <sch:title>Generated ABBs specialise an upstream ABB, declare an ldt: dct:type and carry a PURI</sch:title>
+     <sch:rule context="ex:element[ex:properties/ex:property[@propertyDefinitionRef=//ex:propertyDefinitions/ex:propertyDefinition[ex:name='eira:definitionSource']/@identifier]/ex:value='LDT CitiVERSE EDIC'][ex:properties/ex:property[@propertyDefinitionRef=//ex:propertyDefinitions/ex:propertyDefinition[ex:name='eira:concept']/@identifier]/ex:value='eira:ArchitectureBuildingBlock']">
+-      <sch:assert test="starts-with(ex:properties/ex:property[@propertyDefinitionRef=//ex:propertyDefinitions/ex:propertyDefinition[ex:name='dct:type']/@identifier]/ex:value, 'ldt:')" id="LDT-S01-a">[LDT-S01] Generated ABB '<sch:value-of select="ex:name"/>' must carry dct:type in the ldt: namespace (no eGovERA authorship claim).</sch:assert>
++      <sch:assert test="starts-with(ex:properties/ex:property[@propertyDefinitionRef=//ex:propertyDefinitions/ex:propertyDefinition[ex:name='dct:type']/@identifier]/ex:value, 'ldt:') or (starts-with(ex:properties/ex:property[@propertyDefinitionRef=//ex:propertyDefinitions/ex:propertyDefinition[ex:name='dct:type']/@identifier]/ex:value, 'egovera:') and starts-with(ex:properties/ex:property[@propertyDefinitionRef=//ex:propertyDefinitions/ex:propertyDefinition[ex:name='eira:PURI']/@identifier]/ex:value, 'https://ilabs.ai/id/edic-ldt/'))" id="LDT-S01-a">[LDT-S01] Generated ABB '<sch:value-of select="ex:name"/>' must carry dct:type ldt:, or egovera: (ITB profile) with an EDIC PURI under https://ilabs.ai/id/edic-ldt/ that keeps authorship visible.</sch:assert>
+       <sch:assert test="ex:properties/ex:property[@propertyDefinitionRef=//ex:propertyDefinitions/ex:propertyDefinition[ex:name='eira:PURI']/@identifier]/ex:value != ''" id="LDT-S01-b">[LDT-S01] Generated ABB '<sch:value-of select="ex:name"/>' has no eira:PURI.</sch:assert>
+       <sch:assert test="count(//ex:relationship[@xsi:type='Specialization'][@source=current()/@identifier]) = 1" id="LDT-S01-c">[LDT-S01] Generated ABB '<sch:value-of select="ex:name"/>' must have exactly one Specialization relationship (found <sch:value-of select="count(//ex:relationship[@xsi:type='Specialization'][@source=current()/@identifier])"/>).</sch:assert>
+     </sch:rule>

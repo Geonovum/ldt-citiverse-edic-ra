@@ -1,0 +1,13 @@
+{
+  "agent_extension_EDIC_LDT_RA_v2_3_20261227_definition_exchange.xml": {
+    "sbbs_removed": 50,
+    "relationships_removed": 211,
+    "dct_type_rewritten": 0,
+    "xsd_valid": true,
+    "result": "SUCCESS",
+    "errors": 0,
+    "by_rule": {},
+    "upstream_items": [],
+    "report": "agent_extension_EDIC_LDT_RA_v2_3_20261227_definition_exchange__definition_completeness4.7_0_0__20261227T134811Z.tar.xml"
+  }
+}

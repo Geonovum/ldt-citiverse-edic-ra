@@ -1,0 +1,13 @@
+{
+  "validation_type": "ldt_schematron.1_0_0",
+  "result": "SUCCESS",
+  "errors": 0,
+  "warnings": 0,
+  "infos": 0,
+  "assertions": 41,
+  "items": [],
+  "report_file": "baseline_EDIC_LDT_RA_v2_1_20261210/baseline_EDIC_LDT_RA_v2_1_20261210_exchange__ldt_schematron.1_0_0__20261210T183553Z.tar.xml",
+  "date": "2026-12-10T18:35:53Z",
+  "http_status": 0,
+  "fault": null
+}

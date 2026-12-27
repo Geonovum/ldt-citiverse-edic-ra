@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tr:TAR xmlns:tr="http://www.gitb.com/tr/v1/">
+  <tr:result>SUCCESS</tr:result>
+  <tr:date>2026-12-10T18:35:53Z</tr:date>
+  <tr:context>
+    <tr:validationType>ldt_schematron.1_0_0</tr:validationType>
+    <tr:checked>{"fired_rules": 41}</tr:checked>
+  </tr:context>
+  <tr:counters>
+    <tr:nrOfAssertions>0</tr:nrOfAssertions>
+    <tr:nrOfErrors>0</tr:nrOfErrors>
+    <tr:nrOfWarnings>0</tr:nrOfWarnings>
+  </tr:counters>
+  <tr:reports/>
+</tr:TAR>
